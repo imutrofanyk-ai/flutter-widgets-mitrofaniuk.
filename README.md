@@ -56,8 +56,8 @@ test/       unit-, widget- та інтеграційні тести
 ![Лічильник](docs/screenshots/counter.png)
 
 ## Посилання
+- Live demo: https://imutrofanyk-ai.github.io/flutter-widgets-web/
 
-- Live demo: _додати_
 - Дизайн-система (Figma): _додати_
 - Відео-демо: _додати_
 - Архітектура (діаграми): _додати_
