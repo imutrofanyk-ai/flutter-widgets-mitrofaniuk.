@@ -43,7 +43,17 @@ test/       unit-, widget- та інтеграційні тести
 
 ## Скріншоти
 
-_Додати: головна, товари, профіль, вітрина віджетів._
+| Головна | Товари |
+|---|---|
+| ![Головна](docs/screenshots/home.png) | ![Товари](docs/screenshots/products.png) |
+
+| Профіль | Віджети |
+|---|---|
+| ![Профіль](docs/screenshots/profile.png) | ![Віджети](docs/screenshots/showcase.png) |
+
+Лічильник (AnimatedCounter) на максимумі:
+
+![Лічильник](docs/screenshots/counter.png)
 
 ## Посилання
 
